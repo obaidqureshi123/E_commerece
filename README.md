@@ -13,6 +13,8 @@
 ![.NET](https://img.shields.io/badge/.NET_Web_API-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
 
+<img width="1493" height="640" alt="image" src="https://github.com/user-attachments/assets/b39be612-004f-4705-b31a-31b5b8f1813a" />
+
 </div>
 
 ---
@@ -28,6 +30,8 @@
 ![ApexNoir Main Storefront Preview](docs/images/hero-preview.png)
 
 ---
+## 🛍️ Product Add to cart
+<img width="864" height="1152" alt="image" src="https://github.com/user-attachments/assets/8c960b94-27f2-4cfa-9a2b-397e79f751cb" />
 
 ## 🛍️ Storefront & Product Catalog
 
@@ -43,9 +47,11 @@ The customer-facing storefront is built for speed, visual clarity, and effortles
 <!-- SHOP / CATALOG SCREENSHOT: Take a screenshot of Product Grid & Modal  -->
 <!-- Save it as: docs/images/shop-catalog.png                              -->
 <!-- ===================================================================== -->
-![Shop Catalog and Product Details](docs/images/shop-catalog.png)
+![Shop Catalog and Product Details]
 
 ---
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/5fe6d09d-88bc-41ed-b048-7a986a194132" />
+
 
 ## 🎬 Interactive Admin Video Stories
 
@@ -58,7 +64,7 @@ To bring social-style engagement to the storefront, ApexNoir features an **Insta
 <!-- STORIES SCREENSHOT: Take a screenshot of the Rounded-Square Stories   -->
 <!-- Save it as: docs/images/stories-section.png                           -->
 <!-- ===================================================================== -->
-![Interactive Video Stories Section](docs/images/stories-section.png)
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/db66d7ea-bae7-4576-878a-126ab2a9c514" />
 
 ---
 
@@ -75,7 +81,7 @@ The **Admin Dashboard** gives the store owner complete control over inventory an
 <!-- ADMIN DASHBOARD SCREENSHOT: Take a screenshot of your Admin Panel     -->
 <!-- Save it as: docs/images/admin-dashboard.png                           -->
 <!-- ===================================================================== -->
-![Admin Dashboard Overview](docs/images/admin-dashboard.png)
+<img width="1152" height="864" alt="image" src="https://github.com/user-attachments/assets/2eab12c8-0227-480d-a251-c5217b5f6108" />
 
 ---
 
