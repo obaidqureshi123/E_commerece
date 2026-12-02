@@ -27,7 +27,7 @@
 <!-- MAIN HERO SCREENSHOT: Take a full screenshot of your Home/Hero page   -->
 <!-- Save it as: docs/images/hero-preview.png                              -->
 <!-- ===================================================================== -->
-![ApexNoir Main Storefront Preview](docs/images/hero-preview.png)
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/ce4a7083-2497-4b56-80ae-9cff669e4c7a" />
 
 ---
 ## 🛍️ Product Add to cart
